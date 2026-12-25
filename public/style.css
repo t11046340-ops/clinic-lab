@@ -1,0 +1,305 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #203047;
+}
+
+.header {
+    min-height: 80px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.logo {
+    color: #087f8c;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #34465e;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #0796a5;
+}
+
+.hero {
+    min-height: 510px;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background: linear-gradient(120deg, #e5f6f7, #edf3ff);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #078b98;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.hero p {
+    color: #66768a;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 15px 28px;
+    background: #078b98;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main-button:hover {
+    background: #066d78;
+}
+
+.hero-card {
+    width: 330px;
+    padding: 35px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.medical-icon {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 20px;
+    display: grid;
+    place-items: center;
+    background: #e2f7f7;
+    border-radius: 50%;
+    color: #078b98;
+    font-size: 48px;
+}
+
+.hero-card p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+}
+
+.stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.stats strong {
+    color: #078b98;
+    font-size: 22px;
+}
+
+.stats small {
+    color: #78889b;
+}
+
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin: 15px 0 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    padding: 35px 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    color: #078b98;
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.doctors {
+    background: #eaf5f7;
+}
+
+.doctor-status {
+    margin-top: 12px;
+    color: #078b98 !important;
+    font-weight: bold;
+}
+
+.booking {
+    background: white;
+}
+
+.booking-description {
+    color: #718096;
+    margin-bottom: 25px;
+}
+
+.booking-form {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #f5f8fc;
+    border-radius: 16px;
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d9e2ec;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #078b98;
+    border-color: transparent;
+}
+
+.booking-form button {
+    font-size: 15px;
+}
+
+#booking-message {
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+footer {
+    padding: 30px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #172e43;
+    color: white;
+}
+
+footer p {
+    color: #bdcbd6;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .header {
+        padding: 22px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
