@@ -1,4 +1,3 @@
-
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -59,6 +58,7 @@ public class ScheduleService {
             if (isAvailable(current)) {
                 freeTimes.add(current);
             }
+
             current = current.plusHours(1);
         }
 
