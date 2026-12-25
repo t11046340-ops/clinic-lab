@@ -4,115 +4,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MedCare — Клиника</title>
+    <title>MedCare — Заманауи клиника</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header class="header">
-    <div class="logo">✚ MedCare</div>
-    <nav>
-        <a href="#home">Басты бет</a>
-        <a href="#doctors">Дәрігерлер</a>
-        <a href="#services">Қызметтер</a>
-        <a href="#booking">Жазылу</a>
-    </nav>
+    <div class="container nav">
+        <a href="#home" class="logo">✚ MedCare</a>
+        <nav>
+            <a href="#home">Басты бет</a>
+            <a href="#services">Қызметтер</a>
+            <a href="#doctors">Дәрігерлер</a>
+            <a href="#booking">Жазылу</a>
+            <a href="#free-time">Бос уақыт</a>
+        </nav>
+        <a href="#booking" class="nav-button">Қабылдауға жазылу</a>
+    </div>
 </header>
 
-<section class="hero" id="home">
-    <div class="hero-content">
-        <span class="tag">СІЗДІҢ ДЕНСАУЛЫҒЫҢЫЗ — БІЗ ҮШІН МАҢЫЗДЫ</span>
-        <h1>Денсаулығыңызға<br>қамқорлық — біздің міндет</h1>
-        <p>Білікті дәрігерлер мен заманауи медициналық қызметтер бір жерде.</p>
-        <a class="main-button" href="#booking">Қабылдауға жазылу</a>
-    </div>
-
-    <div class="hero-card">
-        <div class="medical-icon">✚</div>
-        <h2>MedCare клиникасы</h2>
-        <p>Сапалы медициналық қызмет көрсету орталығы</p>
-        <div class="stats">
-            <div><strong>15+</strong><small>Дәрігер</small></div>
-            <div><strong>10 жыл</strong><small>Тәжірибе</small></div>
+<main>
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="eyebrow">MEDCARE КЛИНИКАСЫ</span>
+                <h1>Сіздің денсаулығыңыз — біздің басты міндетіміз</h1>
+                <p>Тәжірибелі дәрігерлер, сапалы медициналық қызмет және ыңғайлы онлайн жазылу жүйесі.</p>
+                <a href="#booking" class="main-btn">Қабылдауға жазылу →</a>
+            </div>
+            <div class="hero-image">
+                <div class="hero-symbol">✚</div>
+                <div class="hero-info">
+                    <strong>MedCare</strong>
+                    <span>Сенімді медициналық көмек</span>
+                </div>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<section class="section" id="services">
-    <span class="tag">БІЗДІҢ ҚЫЗМЕТТЕР</span>
-    <h2>Медициналық қызметтер</h2>
-
-    <div class="cards">
-        <article class="card">
-            <div class="card-icon">♡</div>
-            <h3>Кардиология</h3>
-            <p>Жүрек және қан тамырлары денсаулығын тексеру.</p>
-        </article>
-
-        <article class="card">
-            <div class="card-icon">✚</div>
-            <h3>Терапия</h3>
-            <p>Жалпы медициналық тексеру және кеңес беру.</p>
-        </article>
-
-        <article class="card">
-            <div class="card-icon">⚕</div>
-            <h3>Неврология</h3>
-            <p>Жүйке жүйесі ауруларын диагностикалау.</p>
-        </article>
-    </div>
-</section>
-
-<section class="section doctors" id="doctors">
-    <span class="tag">БІЗДІҢ МАМАНДАР</span>
-    <h2>Біздің дәрігерлер</h2>
-
-    <div id="doctor-list" class="cards">
-        <p>Дәрігерлер тізімі жүктелуде...</p>
-    </div>
-</section>
-
-<section class="section booking" id="booking">
-    <span class="tag">ОНЛАЙН ЖАЗЫЛУ</span>
-    <h2>Дәрігер қабылдауына жазылу</h2>
-    <p class="booking-description">
-        Өзіңізге ыңғайлы дәрігерді таңдап, қабылдау уақытын белгілеңіз.
-    </p>
-
-    <form id="booking-form" class="booking-form">
-
-        <div class="form-group">
-            <label for="patientName">Пациенттің аты-жөні</label>
-            <input type="text" id="patientName"
-                   placeholder="Аты-жөніңізді енгізіңіз" required>
+    <section class="section container" id="services">
+        <div class="section-heading">
+            <span class="eyebrow">БІЗДІҢ ҚЫЗМЕТТЕР</span>
+            <h2>Сізге арналған медициналық қызметтер</h2>
+            <p>Денсаулығыңызды бақылауға көмектесеміз.</p>
         </div>
-
-        <div class="form-group">
-            <label for="doctorName">Дәрігерді таңдаңыз</label>
-            <select id="doctorName" required>
-                <option value="">Дәрігерді таңдаңыз</option>
-            </select>
+        <div class="cards">
+            <article class="card"><div class="card-icon">♡</div><h3>Кардиология</h3><p>Жүрек-қан тамырлары жүйесін тексеру және кеңес беру.</p></article>
+            <article class="card"><div class="card-icon">✚</div><h3>Терапия</h3><p>Жалпы денсаулық жағдайын тексеру және емдеу.</p></article>
+            <article class="card"><div class="card-icon">◉</div><h3>Неврология</h3><p>Жүйке жүйесі ауруларын анықтау және кеңес беру.</p></article>
         </div>
+    </section>
 
-        <div class="form-group">
-            <label for="appointmentDate">Қабылдау күні мен уақыты</label>
-            <input type="datetime-local" id="appointmentDate" required>
+    <section class="section doctors-section" id="doctors">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">БІЗДІҢ МАМАНДАР</span>
+                <h2>Тәжірибелі дәрігерлер</h2>
+                <p>Өзіңізге қажетті дәрігерді таңдаңыз.</p>
+            </div>
+            <div class="filter-box">
+                <label for="specialty-filter">Мамандық бойынша іздеу</label>
+                <select id="specialty-filter">
+                    <option value="">Барлық дәрігерлер</option>
+                    <option value="Кардиолог">Кардиолог</option>
+                    <option value="Терапевт">Терапевт</option>
+                    <option value="Невролог">Невролог</option>
+                </select>
+            </div>
+            <div id="doctor-list" class="cards">Дәрігерлер жүктелуде...</div>
         </div>
+    </section>
 
-        <button type="submit" class="main-button">
-            Қабылдауға жазылу
-        </button>
+    <section class="section container" id="booking">
+        <div class="section-heading">
+            <span class="eyebrow">ОНЛАЙН ЖАЗЫЛУ</span>
+            <h2>Қабылдауға жазылыңыз</h2>
+            <p>Мәліметтеріңізді толтырып, дәрігерге жазылыңыз.</p>
+        </div>
+        <div class="booking-wrapper">
+            <div class="booking-description">
+                <div class="booking-icon">✚</div>
+                <h3>MedCare клиникасы</h3>
+                <p>Өзіңізге ыңғайлы уақытты таңдаңыз. Жазылуыңыз қабылдау кестесінде көрсетіледі.</p>
+            </div>
+            <form id="booking-form">
+                <label for="patientName">Аты-жөніңіз</label>
+                <input id="patientName" type="text" placeholder="Аты-жөніңізді енгізіңіз" required>
+                <label for="doctorName">Дәрігер</label>
+                <select id="doctorName" required><option value="">Дәрігерді таңдаңыз</option></select>
+                <label for="appointmentDate">Қабылдау күні мен уақыты</label>
+                <input id="appointmentDate" type="datetime-local" required>
+                <button type="submit" class="main-btn">Қабылдауға жазылу</button>
+                <p id="booking-message"></p>
+            </form>
+        </div>
+    </section>
 
-        <p id="booking-message"></p>
-    </form>
-</section>
+    <section class="section container" id="free-time">
+        <div class="section-heading">
+            <span class="eyebrow">БОС УАҚЫТТАР</span>
+            <h2>Қабылдауға бос уақыт іздеу</h2>
+            <p>Күнді таңдап, сол күнгі қолжетімді уақыттарды қараңыз.</p>
+        </div>
+        <div class="filter-box">
+            <label for="free-date">Күнді таңдаңыз</label>
+            <input type="date" id="free-date">
+            <button type="button" class="main-btn" id="find-free-time">Бос уақытты іздеу</button>
+            <div id="free-time-results" class="cards"></div>
+        </div>
+    </section>
 
-<footer>
-    <div class="logo">✚ MedCare</div>
-    <p>© 2026 MedCare. Клиника сайты.</p>
+    <section class="section schedule-section" id="schedule">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">ҚАБЫЛДАУ КЕСТЕСІ</span>
+                <h2>Жазылу тарихы</h2>
+                <p>Жасалған жазылуларды осы жерден басқара аласыз.</p>
+            </div>
+            <button id="refresh-schedule" class="main-btn" type="button">Кестені жаңарту</button>
+            <div id="schedule-list" class="cards"></div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <h2>✚ MedCare</h2>
+        <p>Сіздің денсаулығыңыз — біздің қамқорлығымыз.</p>
+        <p>© 2026 MedCare Clinic. Барлық құқықтар қорғалған.</p>
+    </div>
 </footer>
-
 <script src="script.js"></script>
-
 </body>
 </html>
