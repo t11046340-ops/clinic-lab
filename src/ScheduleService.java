@@ -1,12 +1,24 @@
 
 import java.time.DayOfWeek;
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 
 public class ScheduleService {
 
     private final List<Appointment> appointments = new ArrayList<>();
+
+    private final Set<LocalDate> holidays = Set.of(
+            LocalDate.of(2027, 1, 1),
+            LocalDate.of(2027, 1, 2),
+            LocalDate.of(2027, 3, 8),
+            LocalDate.of(2027, 3, 22),
+            LocalDate.of(2027, 5, 1),
+            LocalDate.of(2027, 5, 9),
+            LocalDate.of(2027, 12, 16)
+    );
 
     public void addAppointment(Appointment appointment) {
         appointments.add(appointment);
@@ -21,6 +33,10 @@ public class ScheduleService {
 
         if (day == DayOfWeek.SATURDAY ||
             day == DayOfWeek.SUNDAY) {
+            return false;
+        }
+
+        if (holidays.contains(dateTime.toLocalDate())) {
             return false;
         }
 
